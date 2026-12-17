@@ -2,6 +2,8 @@
 
 **Write a lesson once. Share one small file that works on any phone with no internet.**
 
+**Live editor:** https://pocketlesson-editor.vercel.app (click **Load sample**, then **Save lesson file**, then open the file in airplane mode).
+
 Built for [AccessED Hacks](https://accessed-hacks.devpost.com/) (theme door: *Connect*: offline, low-bandwidth, older and shared devices).
 
 ## The barrier
